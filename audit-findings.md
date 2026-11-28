@@ -1,4 +1,10 @@
-# Core Flow Audit Findings
+# Tarihsel MVP kontrol listesi
+
+> **Durum açıklaması — 28.11.2026:** Aşağıdaki liste ilk MVP incelemesine ait tarih/durum bilgisi olmayan bir çalışma notudur. Güncel güvenlik denetimi veya hâlen açık hata listesi olarak kullanılmamalıdır.
+>
+> Güncel kaynakta `server/_core/index.ts`, `server/publicApi.ts` modülünü `/api/v1` altında bağlıyor; bu nedenle aşağıdaki “public HTTP endpoint yok” maddesi güncel durumu anlatmıyor. Diğer eski maddeler bu doküman temizliğinde işlevsel olarak yeniden test edilmedi; hepsinin çözüldüğü iddia edilmez. Güncel kapsam ve planlanan özellikler [README.md](README.md) içindedir. Yeni bulgular, incelenen commit ve tekrar üretim adımlarıyla birlikte açık/çözüldü durumuyla kaydedilmelidir.
+
+## İlk incelemenin tarihsel notları
 
 ## 1. Belge Yükleme
 - Documents.tsx sadece metin yapıştırma destekliyor, gerçek file input yok
